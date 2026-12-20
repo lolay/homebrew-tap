@@ -1,7 +1,7 @@
 class Nowline < Formula
   desc "Parse, validate, and convert .nowline roadmap files"
   homepage "https://github.com/lolay/nowline"
-  version "0.16.2"
+  version "0.16.3"
   license "Apache-2.0"
 
   livecheck do
@@ -11,42 +11,42 @@ class Nowline < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lolay/nowline/releases/download/v0.16.2/nowline-macos-arm64"
-      sha256 "8062dc005fc6448b6c4741c764736a5572b5bae97fdb07a47f647b793eab07a4"
+      url "https://github.com/lolay/nowline/releases/download/v0.16.3/nowline-macos-arm64"
+      sha256 "123b8d8e3f204d18ffc93eb3cdd1eb48d42a2b041f80f8001452b10b2807e1a7"
     else
-      url "https://github.com/lolay/nowline/releases/download/v0.16.2/nowline-macos-x64"
-      sha256 "ad3b6e5bfe9f279aa2bd060437043d4d96127b9a973a00d1f6750b33508ea91e"
+      url "https://github.com/lolay/nowline/releases/download/v0.16.3/nowline-macos-x64"
+      sha256 "80f360239d20aab7e6a75f643d81dfdf9bbf0cd60c5fe3548e7c9db6cddbf70a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lolay/nowline/releases/download/v0.16.2/nowline-linux-arm64"
-      sha256 "3903b88faa4189a5259e4b5676e2ee13376b942066006831bf71554a9c76c946"
+      url "https://github.com/lolay/nowline/releases/download/v0.16.3/nowline-linux-arm64"
+      sha256 "4397e2ac7f959594304d9ccf656e712a8b72e75f7788f29998d4d6270d9bd3a2"
     else
-      url "https://github.com/lolay/nowline/releases/download/v0.16.2/nowline-linux-x64"
-      sha256 "9a7dd9b1f32adcd2cfd203e61159127103f46d8b4ba1f476e76a5f22b531af1b"
+      url "https://github.com/lolay/nowline/releases/download/v0.16.3/nowline-linux-x64"
+      sha256 "c0eddb7e5154732ec998a81bd8f6a560c22c8d0fee43aa65fbb85da3c8abd182"
     end
   end
 
   resource "manpage" do
-    url "https://github.com/lolay/nowline/releases/download/v0.16.2/nowline.1"
-    sha256 "3de8b63b14b488ff0cbfb6ee340508434398a3374dbe85682dc1153f6a7a796c"
+    url "https://github.com/lolay/nowline/releases/download/v0.16.3/nowline.1"
+    sha256 "85f5f502a25cb151eb64a2ebd030bd03640bf53823d16533e67570160ee75bbe"
   end
 
   resource "manpage5" do
-    url "https://github.com/lolay/nowline/releases/download/v0.16.2/nowline.5"
-    sha256 "ed4042596c27492e54c0c19b8a7cf379701e2453d83bb69c06e02127991345dc"
+    url "https://github.com/lolay/nowline/releases/download/v0.16.3/nowline.5"
+    sha256 "40ce659276ddc404cbb611c1c21721f776a01460767a25faae9418207a1b5d8a"
   end
 
   resource "manpage-fr" do
-    url "https://github.com/lolay/nowline/releases/download/v0.16.2/nowline.fr.1"
-    sha256 "a5ead629247af832daf12b3426a33fe60791b60a8ca5da19dca462c32cc035c1"
+    url "https://github.com/lolay/nowline/releases/download/v0.16.3/nowline.fr.1"
+    sha256 "e5fdfd27c475643fc3f0ab2b148b3db5109fa72d4111748ae88ef7d298b98223"
   end
 
   resource "manpage-fr-5" do
-    url "https://github.com/lolay/nowline/releases/download/v0.16.2/nowline.fr.5"
-    sha256 "82eca95b0542657179142e2e6054e1c61b068d4d6399af1b95531fbd79554401"
+    url "https://github.com/lolay/nowline/releases/download/v0.16.3/nowline.fr.5"
+    sha256 "8a865bdd8f8233060d79cebc6b26bb1390b3655b61bb9eb53e672a42900024d5"
   end
 
   def install
